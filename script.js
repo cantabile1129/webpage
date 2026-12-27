@@ -6,9 +6,10 @@ const translations = {
     navPublications: "論文",
     navDevelopment: "開発経験",
     navWorks: "取り組み",
-    heroLead: "慶應義塾大学大学院で、音楽情報処理と音声合成の研究に取り組んでいます。",
+    heroLead: "音声処理や自然言語処理の知見を生かしながら，<br class=\"desktop-break\">音楽情報処理に取り組んでいます．",
     labLink: "Takamichi Lab. / 高道研究室",
-    aboutCopy: "音楽情報処理と音声合成を軸に、データから表現や言語の多様性を捉える研究・開発に取り組んでいます。",
+    aboutCopy: "奏者と楽器の存在を前提としない音楽の可能性を探り，民族音楽の記譜法の自動構築に取り組んでいます．微分音音楽や，音楽と言語の関係にも関心があります．",
+    visionCopy: "技術の発展によって音楽と人との関係が変わる今，従来の演奏や鑑賞にとどまらない，音楽への新しい関わり方を提案したいと考えています．芸術と工学をつなぐことを目指しています．",
     educationLabel: "学歴",
     educationValue: "<span class=\"education-entry\"><span class=\"education-date\">2026年4月–現在</span><span>慶應義塾大学大学院<br>理工学研究科 人間・社会システム情報科学専攻</span></span><span class=\"education-entry\"><span class=\"education-date\">2022年4月–2026年3月</span><span>慶應義塾大学 理工学部 情報工学科</span></span>",
     qualificationsLabel: "資格",
@@ -31,9 +32,9 @@ const translations = {
     orchestraHeading: "慶應義塾ワグネル・<br>ソサィエティー・オーケストラ",
     orchestraSummary: "チェロパートに所属。広報チーフとして、業務の類型化と管理体制の再編、連携強化に取り組みました。",
     choirHeading: "慶應義塾ワグネル・<br>ソサィエティー男声合唱団",
-    choirSummary: "トップテノールとセカンドテノールに所属。チケット係チーフ、六連理事長、発声担当チーフを歴任し、チケット電子化にも従事しました。",
+    choirSummary: "トップテノールに3年，セカンドテノールに1年所属．チケット係チーフ，六連理事長，発声担当チーフを歴任し，チケット電子化にも従事しました．",
     cadenzaHeading: "カデンツァ・<br>フィルハーモニー",
-    cadenzaSummary: "2026年4月から、ピアノとチェロを担当しています。"
+    cadenzaSummary: "ピアノ（約12年目）とチェロ（7年目）を担当しています．"
   },
   en: {
     skip: "Skip to content",
@@ -42,9 +43,10 @@ const translations = {
     navPublications: "Publications",
     navDevelopment: "Experience",
     navWorks: "Activities",
-    heroLead: "I research music information processing and speech synthesis at Keio University.",
+    heroLead: "Drawing on speech processing and natural language processing, I study music information processing.",
     labLink: "Takamichi Lab.",
-    aboutCopy: "I conduct research and development in music information processing and speech synthesis, focusing on how data represents diverse expressions and languages.",
+    aboutCopy: "I explore music that does not assume the presence of performers or instruments, and work on automatically constructing notation systems for ethnic music. I am also interested in microtonal music and the relationship between music and language.",
+    visionCopy: "As technology changes how people engage with music, I hope to propose new ways of relating to it beyond conventional performance and listening, and to connect art and engineering.",
     educationLabel: "Education",
     educationValue: "<span class=\"education-entry\"><span class=\"education-date\">Apr. 2026–Present</span><span>Graduate School of Science and Technology,<br>Keio University</span></span><span class=\"education-entry\"><span class=\"education-date\">Apr. 2022–Mar. 2026</span><span>B.E., Department of Information and Computer Science,<br>Keio University</span></span>",
     qualificationsLabel: "Qualifications",
@@ -67,9 +69,9 @@ const translations = {
     orchestraHeading: "Keio Wagner Society Orchestra",
     orchestraSummary: "Played in the cello section and served as publicity chief, where I categorized operations, reorganized management, and strengthened coordination.",
     choirHeading: "Keio Wagner Society Male Choir",
-    choirSummary: "Sang as a first and second tenor. Served as ticket chief, Rokken chair, and vocalization chief, and helped digitize tickets for the 150th regular concert.",
+    choirSummary: "Sang first tenor for three years and second tenor for one year. Served as ticket chief, Rokken chair, and vocalization chief, and helped digitize concert tickets.",
     cadenzaHeading: "Cadenza Philharmonic",
-    cadenzaSummary: "Since April 2026, I have played piano and cello."
+    cadenzaSummary: "I play piano (about 12 years of experience) and cello (seven years)."
   }
 };
 
